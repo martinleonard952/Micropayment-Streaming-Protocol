@@ -411,7 +411,6 @@
         (ok true)
     )
 )
-
 ;; Pause a stream
 (define-public (pause-stream (stream-id uint))
     (let
