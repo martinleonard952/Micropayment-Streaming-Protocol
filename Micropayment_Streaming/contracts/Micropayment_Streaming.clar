@@ -175,7 +175,6 @@
         (err err-not-found)
     )
 )
-
 ;; Check if stream is active
 (define-read-only (is-stream-active (stream-id uint))
     (match (get-stream stream-id)
