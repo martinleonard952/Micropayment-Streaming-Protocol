@@ -50,7 +50,6 @@
         cancelled-at: uint
     }
 )
-
 ;; Track user's streams
 (define-map sender-streams
     { sender: principal }
