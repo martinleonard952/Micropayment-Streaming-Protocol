@@ -367,7 +367,6 @@
         (ok withdrawable)
     )
 )
-
 ;; Cancel stream and refund remaining balance
 (define-public (cancel-stream (stream-id uint))
     (let
