@@ -149,7 +149,6 @@
         (err err-not-found)
     )
 )
-
 ;; Calculate total streamed so far
 (define-read-only (get-total-streamed (stream-id uint))
     (match (get-stream stream-id)
