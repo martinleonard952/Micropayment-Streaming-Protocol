@@ -330,7 +330,6 @@
         (ok stream-id)
     )
 )
-
 ;; Withdraw available funds from stream
 (define-public (withdraw-from-stream (stream-id uint))
     (let
