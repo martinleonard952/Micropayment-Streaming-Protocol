@@ -75,7 +75,6 @@
     { user: principal }
     { balance: uint }
 )
-
 ;; Withdrawal history for analytics
 (define-map withdrawal-history
     { stream-id: uint, withdrawal-count: uint }
