@@ -428,7 +428,6 @@
         (ok true)
     )
 )
-
 ;; Resume a paused stream
 (define-public (resume-stream (stream-id uint))
     (let
