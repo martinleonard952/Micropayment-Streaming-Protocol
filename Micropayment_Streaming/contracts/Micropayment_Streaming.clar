@@ -60,7 +60,6 @@
     { recipient: principal }
     { stream-ids: (list 50 uint), count: uint }
 )
-
 ;; Stream metadata for additional info
 (define-map stream-metadata
     { stream-id: uint }
